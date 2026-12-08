@@ -3,7 +3,7 @@ module varchd
 go 1.27
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/godbus/dbus/v5 v5.2.2
 )
 
